@@ -1,7 +1,24 @@
 {
   "version": "1.0",
   "owner": "himilce78",
-  "generatedAt": "2026-12-16T07:05:14.434247Z",
-  "totalBooks": 0,
-  "books": []
+  "generatedAt": "2026-12-16T07:07:39.639301Z",
+  "totalBooks": 1,
+  "books": [
+    {
+      "id": "66369254-8806-4004-9641-ea535ae9fe51",
+      "title": "El último juego",
+      "author": "Barker, J. D.",
+      "publisher": "Epublibre",
+      "languageCode": "es",
+      "description": "La polémica presentadora de radio Jordan Briggs ha conseguido ser una de las voces más famosas del país, con un estilo de lo más personal: es incapaz de contenerse y dice siempre lo que piensa, por impopular que sea, a micro abierto frente a millones de oyentes. Cuando uno de sus oyentes, Bernie, le propone empezar un juego en directo, Jordan lo ve cómo la mejor forma de empezar la mañana y acepta, sin darse cuenta de que, sin querer, va a abrir una puerta al pasado y el juego de Bernie se va a convertir en una trampa mortal que dejará muchas víctimas en su camino. Está claro que Bernie quiere venganza, y Jordan comprenderá que toda acción tiene sus consecuencias… La policía tiene las horas contadas para conseguir atar cabos y anticiparse a este asesino que siempre va un paso por delante.",
+      "publishedAt": "2020-01-01T01:00:00.000",
+      "chapterCount": 91,
+      "readingProgress": 0.0,
+      "tags": [
+        "Novela",
+        "Policial"
+      ],
+      "coverImage": "covers/66369254-8806-4004-9641-ea535ae9fe51.jpg"
+    }
+  ]
 }
