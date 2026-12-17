@@ -1,8 +1,8 @@
 {
   "version": "1.0",
   "owner": "himilce78",
-  "generatedAt": "2026-12-17T15:02:19.605118Z",
-  "totalBooks": 2,
+  "generatedAt": "2026-12-17T15:02:28.892493Z",
+  "totalBooks": 3,
   "books": [
     {
       "id": "66369254-8806-4004-9641-ea535ae9fe51",
@@ -19,6 +19,22 @@
         "Policial"
       ],
       "coverImage": "covers/66369254-8806-4004-9641-ea535ae9fe51.jpg"
+    },
+    {
+      "id": "53204bab-315f-43ae-96b0-4d874146fd98",
+      "title": "Niebla y acero",
+      "author": "Hernández, José Zoilo",
+      "publisher": "",
+      "languageCode": "es",
+      "description": "Hispania, año 456 d.C. Tras varias décadas abandonada a su suerte frente al acoso de los pueblos bárbaros, el nuevo emperador de Roma ha vuelto a dirigir sus ojos hacia la distante Diocesis hispaniarum. Será Teodorico, rey de los visigodos, federados del imperio, el encargado de atravesar los Pirineos con un magnífico ejército, con la misión de poner fin a las correrías suevas en territorio peninsular e instaurar de nuevo la paz de Roma entre sus fronteras. La batalla del Urbicus, donde las tropas visigodas fuerzan la retirada del derrotado ejército suevo hacia el interior de la Gallaecia, es solo el primer paso de la ambiciosa estrategia del soberano godo para acometer su aventura hispana. Attax, el veterano guerrero alano; Marco, su protegido, y su variopinto grupo, proseguirán su camino junto a las tropas de Teodorico, seguros de que su poderío militar les permitirá saciar sus aún no satisfechas ansias de venganza. Pero en una época en la que la única ley válida es la que se escribe con la sangre de los derrotados, y un puñado de tierra en el que asentarse vale más que cualquier palabra, nada es lo que parece, y la amenaza de la traición puede esconderse detrás de cualquier sonrisa. Y, en ocasiones, el precio a pagar por culminar una venganza puede ser tan amargo que marque tu vida para siempre. Atraviesa las nieblas del Annas y sumérgete nuevamente en una Hispania al borde del caos, oscura y fronteriza, vista por los ojos de Attax, mientras con su diestra, cada vez más cansada, sujeta su spatha. Déjate llevar por el rítmico retumbar de los tambores, por el estruendo del entrechocar de los aceros, y siente cómo la vida pugna por aflorar entre las cenizas de una tierra devastada por la guerra.",
+      "publishedAt": "2017-11-01T01:00:00.000",
+      "chapterCount": 36,
+      "readingProgress": 0.0,
+      "tags": [
+        "Novela",
+        "Histórico"
+      ],
+      "coverImage": "covers/53204bab-315f-43ae-96b0-4d874146fd98.jpg"
     },
     {
       "id": "13c207f5-97a2-4910-aeff-aa92269ccecf",
